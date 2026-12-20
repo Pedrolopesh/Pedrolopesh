@@ -46,6 +46,11 @@ A gamified to-do list for iOS and Android: dailies, tasks and habits earn EXP an
 
 [See the repository →](https://github.com/Pedrolopesh/next-journey-to-do-list-gamified)
 
+## 📊 GitHub profile
+
+- **3,500+ contributions** since 2019, including private work
+- **80+ repositories**, across my own projects and team codebases
+
 ## 💼 Experience
 
 | Period | Role | Company |
