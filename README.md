@@ -2,6 +2,8 @@
   <img src="assets/pedro-lopes-banner.webp" width="100%" alt="Pedro Lopes, Software Engineer: a pixel art version of Pedro walking through a city at night, collecting achievements such as pull request, CI/CD, SecOps, load test, observability, AI agents, team leadership and platform launch, ending with a level up dance"/>
 </p>
 
+<img align="right" width="250" src="assets/pedro-code.webp" alt="Photo of Pedro Lopes turning into code and back"/>
+
 # Hi, I'm Pedro Lopes 👋
 
 I'm a software engineer from São Paulo, today working as Tech Lead and Senior Software Engineer at X-VIA Tecnologia. I started in tech as a QA testing financial products, then moved to front-end, then to full stack, and along the way I ended up leading teams too, between architecture, code review and helping people get unstuck.
