@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/pedro-lopes-banner.webp" width="100%" alt="Pedro Lopes, Software Engineer: a pixel art version of Pedro walking through a city at night, collecting achievements such as pull request, CI/CD, SecOps, load test, observability, AI agents, team leadership and platform launch, above a list of the stacks Pedro works with"/>
+  <img src="assets/pedro-lopes-banner.webp" width="100%" alt="Pedro Lopes, Software Engineer: a pixel art version of Pedro walking through a city at night, collecting achievements such as pull request, CI/CD, SecOps, load test, observability, AI agents, team leadership and platform launch, ending with a level up dance"/>
 </p>
 
 # Hi, I'm Pedro Lopes 👋
