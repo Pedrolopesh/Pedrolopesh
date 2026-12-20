@@ -10,7 +10,7 @@ I build web and mobile products end to end, from interface to API and deployment
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-pedrolopes.tech-2F6FEF?style=for-the-badge)](https://pedrolopes.tech)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pedro_Lopes-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/pedro-lopes-50b3b818a/)
-[![Contact](https://img.shields.io/badge/Contact-Send_a_message-7C3AED?style=for-the-badge)](https://pedrolopes.tech/contact)
+[![Contact](https://img.shields.io/badge/Contact-Send_a_message-7C3AED?style=for-the-badge)](https://pedrolopes.tech/Contact)
 
 ## For recruiters and engineering leaders
 
