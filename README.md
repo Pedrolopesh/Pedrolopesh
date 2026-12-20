@@ -2,17 +2,21 @@
   <img src="assets/pedro-lopes-banner.webp" width="100%" alt="Pedro Lopes, Software Engineer: a pixel art version of Pedro walking through a city at night, collecting achievements such as pull request, CI/CD, SecOps, load test, observability, AI agents, team leadership and platform launch, ending with a level up dance"/>
 </p>
 
-<img align="right" width="250" src="assets/pedro-code.webp" alt="Photo of Pedro Lopes turning into code and back"/>
-
 # Hi, I'm Pedro Lopes 👋
 
 I'm a software engineer from São Paulo, today working as Tech Lead and Senior Software Engineer at X-VIA Tecnologia. I started in tech as a QA testing financial products, then moved to front-end, then to full stack, and along the way I ended up leading teams too, between architecture, code review and helping people get unstuck.
 
-I also founded [We Tech Hub](https://www.wetechhub.com.br), where we build software for other companies, and [We Party](https://www.wepartyapp.com), a social network for people who love events.
+I also founded [We Tech Hub](https://www.wetechhub.com.br), where we build software for other companies, and where I'm building [Next Journey](https://github.com/Pedrolopesh/next-journey-to-do-list-gamified), a to-do list that works like a game.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-pedrolopes.tech-2F6FEF?style=for-the-badge)](https://pedrolopes.tech)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pedro_Lopes-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/pedro-lopes-50b3b818a/)
 [![Contact](https://img.shields.io/badge/Contact-Send_a_message-7C3AED?style=for-the-badge)](https://pedrolopes.tech/Contact)
+
+## 📊 My GitHub
+
+<img src="assets/github-overview.svg" width="100%" alt="3,881 contributions since 2019, 1,769 in the last 12 months, 352 pull requests in the last 12 months, 84 repositories. Per year: 2019 116, 2020 411, 2021 191, 2022 33, 2023 274, 2024 588, 2025 502, 2026 1,766. Languages: TypeScript 48%, JavaScript 20%, HTML 7%, Vue 7%, CSS 4%, Other 13%."/>
+
+<sub>Includes private work. Numbers from December 2026.</sub>
 
 ## 🚀 What I'm building
 
@@ -56,8 +60,6 @@ Day to day I move between the product and what keeps it running. I lead and mana
 | Quality | Jest, Playwright, Cypress |
 
 ## 🗺️ The path so far
-
-Since 2019 I've made more than 3,500 contributions on GitHub, private work included, across 80+ repositories.
 
 | When | Role | Where |
 | --- | --- | --- |
