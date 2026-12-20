@@ -4,27 +4,44 @@
 
 # Hi, I'm Pedro Lopes 👋
 
-**Tech Lead & Senior Software Engineer** · São Paulo, Brazil
+I'm a software engineer from São Paulo, today working as Tech Lead and Senior Software Engineer at X-VIA Tecnologia. I started in tech as a QA testing financial products, then moved to front-end, then to full stack, and along the way I ended up leading teams too, which I enjoy, between architecture, code review and helping people get unstuck.
 
-I build web and mobile products end to end, from interface to API and deployment. I started in tech as a QA on financial products, moved to front-end, then to full stack and technical leadership.
+I also founded [We Tech Hub](https://www.wetechhub.com.br), where we build software for other companies, and [We Party](https://www.wepartyapp.com), a social network for people who love events.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-pedrolopes.tech-2F6FEF?style=for-the-badge)](https://pedrolopes.tech)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pedro_Lopes-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/pedro-lopes-50b3b818a/)
 [![Contact](https://img.shields.io/badge/Contact-Send_a_message-7C3AED?style=for-the-badge)](https://pedrolopes.tech/Contact)
 
-## For recruiters and engineering leaders
+## 🚀 What I'm building
 
-- **Today:** Tech Lead & Senior Software Engineer at **X-VIA Tecnologia** (since 2024)
-- **Leadership:** technical direction, architecture, code review and mentoring; close work with Product and Design
-- **Founder:** [We Tech Hub](https://www.wetechhub.com.br) (software services) and [We Party](https://www.wepartyapp.com) (social network for events)
+**[Next Journey](https://github.com/Pedrolopesh/next-journey-to-do-list-gamified)** is where most of my curiosity goes right now. It's a to-do list that works like a game, your dailies, tasks and habits give EXP and coins and move a pixel art character through a story told in chapters, and the city in the banner above comes straight from it. It's still in development, with a React Native app, a NestJS API, and infrastructure that I'm treating as part of the product.
+
+| Project | What it is | My part |
+| --- | --- | --- |
+| [We Party](https://www.wepartyapp.com) | Social network for people who love events | Founder |
+| [Lelume](https://lelume.com.br) | Subscription library of ebooks and audiobooks | Tech by We Tech Hub |
+| [Ateliê Maria Mariana](https://ateliemariamariana.com.br) | E-commerce for handmade table textiles | Tech by We Tech Hub |
+| [Electrolux store](https://loja.electrolux.com.br/) | Gradual move to headless VTEX IO | Software engineer |
+| [BDR APP](https://www.bdrapp.com.br/institucional) | Platform for rap and poetry battles, a friend's project | Contributor |
+
+You can see the rest at [pedrolopes.tech](https://pedrolopes.tech/Project).
+
+## ✍️ From my blog
+
+I write about the projects I worked on, what I tried and what went wrong (posts in Portuguese).
+
+- [Moving the Electrolux store to VTEX IO without stopping sales](https://pedrolopes.tech/blog/migrando-a-loja-da-electrolux-para-vtex-io)
+- [Rebuilding a B2B bank's mobile app, from login to payment](https://pedrolopes.tech/blog/reconstruindo-o-app-da-genesis-bank)
+- [Link Leito: what I learned trying to shorten hospital queues during the pandemic](https://pedrolopes.tech/blog/link-leito-tecnologia-contra-filas-em-hospitais)
+- [PetSystem: from my first project, with no frameworks, to a SaaS for pet shops](https://pedrolopes.tech/blog/petsystem-meu-primeiro-projeto)
+- [The Chat: learning real-time communication with Socket.IO](https://pedrolopes.tech/blog/the-chat-comunicacao-em-tempo-real-com-socket-io)
+- [TORO: building the website of a product that was still being born](https://pedrolopes.tech/blog/site-do-toro-token-produto-em-construcao)
+
+[All posts →](https://pedrolopes.tech/blog)
 
 ## 🧭 What I work with
 
-- **Technical leadership:** leading and managing engineering teams
-- **AI agents:** building agents and orchestrating them
-- **Delivery:** smart, efficient CI/CD pipelines
-- **Reliability:** load testing on platforms, observability for servers and applications
-- **Security:** SecOps
+Day to day I move between the product and what keeps it running. I lead and manage the technical team, build AI agents and orchestrate them, set up CI/CD pipelines that are smart and quick, run load tests on platforms, watch servers and applications with observability, and take care of SecOps.
 
 | Area | Stack |
 | --- | --- |
@@ -36,46 +53,16 @@ I build web and mobile products end to end, from interface to API and deployment
 | AI | AI agents, MCP, Claude Code |
 | Quality | Jest, Playwright, Cypress |
 
-## 🗺️ Current chapter: Next Journey
+## 🗺️ The path so far
 
-A gamified to-do list for iOS and Android: dailies, tasks and habits earn EXP and coins and move your pixel art character through a story told in chapters. **In development.**
+Since 2019 I've made more than 3,500 contributions on GitHub, private work included, across 80+ repositories.
 
-- Monorepo (pnpm + Turborepo): Expo / React Native app, NestJS + Prisma API, shared Zod contracts
-- The server decides all progression, the app only displays it
-- Infrastructure treated as part of the product: separate dev and production environments, infrastructure as code, images scanned and signed before running
-
-[See the repository →](https://github.com/Pedrolopesh/next-journey-to-do-list-gamified)
-
-## 📊 GitHub profile
-
-- **3,500+ contributions** since 2019, including private work
-- **80+ repositories**, across my own projects and team codebases
-
-## 💼 Experience
-
-| Period | Role | Company |
+| When | Role | Where |
 | --- | --- | --- |
-| 2024 – today | Tech Lead & Senior Software Engineer | X-VIA Tecnologia |
-| 2022 – 2024 | Full Stack Lead → Tech Lead & Senior Software Engineer (e-commerce) | Quality Digital |
-| 2019 – 2021 | Front-end Developer (web and mobile) | Stratum Blockchain Tech |
+| 2024 to today | Tech Lead and Senior Software Engineer | X-VIA Tecnologia |
+| 2022 to 2024 | Full Stack Lead, then Tech Lead and Senior Software Engineer | Quality Digital |
+| 2019 to 2021 | Front-end Developer, web and mobile | Stratum Blockchain Tech |
 
-## 🚀 Selected work
-
-| Project | What it is | My role |
-| --- | --- | --- |
-| [We Party](https://www.wepartyapp.com) | Social network for people who love events (Vue 3, NestJS, Prisma) | Founder |
-| [Lelume](https://lelume.com.br) | Subscription digital library: ebooks and audiobooks (Next.js) | Tech by We Tech Hub |
-| [Ateliê Maria Mariana](https://ateliemariamariana.com.br) | E-commerce for handmade table textiles (Next.js) | Tech by We Tech Hub |
-| [Electrolux store](https://loja.electrolux.com.br/) | Gradual migration to headless VTEX IO | Software engineer |
-| [BDR APP](https://www.bdrapp.com.br/institucional) | Platform for rap and poetry battles (React, Express, PostgreSQL) | Contributor |
-
-More projects and the stories behind them: [pedrolopes.tech](https://pedrolopes.tech/Project) · [blog](https://pedrolopes.tech/blog)
-
-## 🎓 Education
-
-- Associate Degree in Artificial Intelligence, FIAP
-- Software Engineering, UDESC
-- Systems Analysis and Development, SENAI SC
-- Graphic Design, SAGA School of Art
+I studied Artificial Intelligence at FIAP, Software Engineering at UDESC, Systems Analysis and Development at SENAI SC and Graphic Design at SAGA.
 
 <sub>Banner scene from Next Journey, with LPC art: <a href="assets/CREDITS.md">credits</a>.</sub>
