@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/next-journey-banner.webp" width="100%" alt="Next Journey: a pixel art version of Pedro Lopes walking through a city at night, collecting coins"/>
+  <img src="assets/pedro-lopes-banner.webp" width="100%" alt="Pedro Lopes, Software Engineer: a pixel art version of Pedro walking through a city at night, collecting commit, pull request, merge and platform launch achievements"/>
 </p>
 
 # Hi, I'm Pedro Lopes 👋
@@ -57,4 +57,4 @@ More projects and the stories behind them: [pedrolopes.tech](https://pedrolopes.
 - Systems Analysis and Development, SENAI SC
 - Graphic Design, SAGA School of Art
 
-<sub>Banner character based on LPC sprites (OGA-BY 3.0), <a href="assets/CREDITS.md">credits</a>.</sub>
+<sub>Banner scene from Next Journey, with LPC art: <a href="assets/CREDITS.md">credits</a>.</sub>
