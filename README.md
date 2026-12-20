@@ -4,7 +4,7 @@
 
 # Hi, I'm Pedro Lopes 👋
 
-I'm a software engineer from São Paulo, today working as Tech Lead and Senior Software Engineer at X-VIA Tecnologia. I started in tech as a QA testing financial products, then moved to front-end, then to full stack, and along the way I ended up leading teams too, which I enjoy, between architecture, code review and helping people get unstuck.
+I'm a software engineer from São Paulo, today working as Tech Lead and Senior Software Engineer at X-VIA Tecnologia. I started in tech as a QA testing financial products, then moved to front-end, then to full stack, and along the way I ended up leading teams too, between architecture, code review and helping people get unstuck.
 
 I also founded [We Tech Hub](https://www.wetechhub.com.br), where we build software for other companies, and [We Party](https://www.wepartyapp.com), a social network for people who love events.
 
@@ -14,7 +14,7 @@ I also founded [We Tech Hub](https://www.wetechhub.com.br), where we build softw
 
 ## 🚀 What I'm building
 
-**[Next Journey](https://github.com/Pedrolopesh/next-journey-to-do-list-gamified)** is where most of my curiosity goes right now. It's a to-do list that works like a game, your dailies, tasks and habits give EXP and coins and move a pixel art character through a story told in chapters, and the city in the banner above comes straight from it. It's still in development, with a React Native app, a NestJS API, and infrastructure that I'm treating as part of the product.
+**[Next Journey](https://github.com/Pedrolopesh/next-journey-to-do-list-gamified)** is what I am building right now. It's a to-do list that works like a game, your dailies, tasks and habits give EXP and coins and move a pixel art character through a story told in chapters, and the city in the banner above comes straight from it. It's still in development, with a React Native app, a NestJS API, and infrastructure that I'm treating as part of the product.
 
 | Project | What it is | My part |
 | --- | --- | --- |
