@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/pedro-lopes-banner.webp" width="100%" alt="Pedro Lopes, Software Engineer: a pixel art version of Pedro walking through a city at night, collecting commit, pull request, merge and platform launch achievements"/>
+  <img src="assets/pedro-lopes-banner.webp" width="100%" alt="Pedro Lopes, Software Engineer: a pixel art version of Pedro walking through a city at night, collecting achievements such as pull request, CI/CD, SecOps, load test, observability, AI agents, team leadership and platform launch, above a list of the stacks Pedro works with"/>
 </p>
 
 # Hi, I'm Pedro Lopes 👋
@@ -16,9 +16,25 @@ I build web and mobile products end to end, from interface to API and deployment
 
 - **Today:** Tech Lead & Senior Software Engineer at **X-VIA Tecnologia** (since 2024)
 - **Leadership:** technical direction, architecture, code review and mentoring; close work with Product and Design
-- **Core:** TypeScript, React, Next.js, React Native, Node.js, NestJS, PostgreSQL
-- **Quality:** Jest, React Testing Library, Cypress, Playwright, CI/CD with GitHub Actions
 - **Founder:** [We Tech Hub](https://www.wetechhub.com.br) (software services) and [We Party](https://www.wepartyapp.com) (social network for events)
+
+## 🧭 What I work with
+
+- **Technical leadership:** leading and managing engineering teams
+- **AI agents:** building agents and orchestrating them
+- **Delivery:** smart, efficient CI/CD pipelines
+- **Reliability:** load testing on platforms, observability for servers and applications
+- **Security:** SecOps
+
+| Area | Stack |
+| --- | --- |
+| Frontend | React, Next.js, Vue, Angular, TypeScript, Tailwind |
+| Mobile | React Native, Expo |
+| Backend | Node.js, NestJS, Express, Prisma, PostgreSQL, GraphQL |
+| Infra | Docker, Ansible, Terraform, OpenTofu, GitHub Actions |
+| SecOps | Trivy, Cosign, OpenBao |
+| AI | AI agents, MCP, Claude Code |
+| Quality | Jest, Playwright, Cypress |
 
 ## 🗺️ Current chapter: Next Journey
 
